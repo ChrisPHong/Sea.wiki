@@ -1,13 +1,13 @@
-Welcome to the Sea wiki!
+Welcome to the `Sea` wiki!
 
 Sea, inspired by <a href="https://robinhood.com/us/en/" target="_blank">Robinhood</a>, is a simple trading app aimed to make trading in the stock market accessible for everyone.
 
-## [Database Schema](https://github.com/graceechi/Flavr/wiki/Database-Schema)
+## [Database Schema](https://github.com/ChrisPHong/Sea/wiki/Database-Schema)
 
 Application PostgreSQL database design.
 
 ## [Features List](https://github.com/ChrisPHong/Sea/wiki/Feature-List)
 
-List of Sea application features for minimum viable product (MVP).
+List of `Sea` application features for minimum viable product (MVP).
 
 
