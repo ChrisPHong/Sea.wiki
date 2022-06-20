@@ -8,21 +8,23 @@
 * Link TBD
 
 # 3. Dashboard + Portfolio
-* Logged in users can CREATE their own business
-* Logged in users can GET all of their businesses  
-* Logged in users can EDIT and DELETE their own businesses.
+* Logged in users can CREATE a portfolio.
+* Logged in users can GET their portfolio.
+* Logged in users can GET their dashboard and portfolio.
+* Logged in users can UPDATE and DELETE their Portfolio.
 
-# 5. Asset/Stock Detail
-* Logged in users can POST reviews/ratings on businesses.
-* Logged in users can EDIT and DELETE their own reviews/ratings.
-* Logged in users can GET see all of the reviews/ratings for each business.
 
-# 6. Watchlist
-* Logged in users can POST a like for a business
-* Logged in users can DELETE a like for a business
+# 4. Asset/Stock Detail
+* Logged in users can GET Stock details.
+* Logged in users can ADD a stock their watchlist
 
-# 7. Asset/Stock Search
-* 
+# 5. Watchlist
+* Logged in users can GET all of their Watchlists.
+* Logged in users can CREATE their own Watchlist.
+* Logged in users can EDIT and DELETE their own Watchlists.
+
+# 6. Asset/Stock Search
+* Logged in users can GET all of the stocks and request specified stocks
 
 
 
