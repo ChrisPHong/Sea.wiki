@@ -107,5 +107,5 @@
     * I can view all my transactions.
     * I want to be able to view a specific transaction and its details.
   * When I'm on the /transactions/:id page:
-    * I can view the stock of the transaction.
+    * I can view the price, type, and date of the transaction.
     * So that I can see a specific transaction.
