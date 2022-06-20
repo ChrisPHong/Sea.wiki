@@ -22,8 +22,8 @@
 
 # Portfolio
 * Get the user's portfolio
-* `/`
+* `GET /`
 
 # Transactions
 * Get all of the user's transactions
-* `/transactions`
+* `GET /transactions`
