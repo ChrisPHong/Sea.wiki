@@ -24,3 +24,5 @@
 * Get the user's portfolio
 * `/, /stocks, /stocks/id, /search`
 
+# Transactions
+* Get all of the user's transactions
