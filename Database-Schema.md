@@ -8,8 +8,6 @@
 | email | string | not null, unique |
 | hashedPassword | string | not null, BINARY |
 | balance | float | not null |
-| created_at | timestamp | not null |
-| updatedAt | timestamp | not null |
 
 ### `Watchlists`
 
@@ -20,8 +18,6 @@
 | imageUrl | text | not null |
 | caption | string | |
 | favesCount | integer | not null, default 0 |
-| created_at | timestamp | not null |
-| updatedAt | timestamp | not null |
 
 * `userId` references `Users` table
 
@@ -33,8 +29,6 @@
 | userId | integer | not null, fk |
 | photoId | integer | not null, fk |
 | comment | string | not null |
-| created_at | timestamp | not null |
-| updatedAt | timestamp | not null |
 
 * `userId` references `Users` table
 * `photoId` references `Photos` table
