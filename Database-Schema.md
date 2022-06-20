@@ -3,13 +3,16 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
-| username | string | not null, unique |
+| first_name | string | not null |
+| last_name | string | not null |
 | email | string | not null, unique |
 | hashedPassword | string | not null, BINARY |
+| init_balance | float | not null |
+| curr_balance | float | not null |
 | created_at | timestamp | not null |
 | updatedAt | timestamp | not null |
 
-### `Photos`
+### `Watchlists`
 
 | column name | data type | details |
 | ------- | --- | --- |
