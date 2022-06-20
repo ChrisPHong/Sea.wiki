@@ -40,9 +40,10 @@
 
 ## Viewing Dashboard + Portfolio
 * As a logged in user, I want to be able to view the portfolio that I have created.
-  * When I'm on the /portfolio page:
+  * When I'm on the / page:
     * I can view the content of the portfolio as well as the associated stocks.
     * So that I can view which stocks are helping my portfolio.
+    * I can also buy or sell stocks from my dashboard. 
     * I can also view recent news and watchlists on my dashboard.
 
 ## Updating Portfolio
@@ -64,7 +65,7 @@
 
 ## Create Watchlist
 * As a logged in user, I want to be able to create a watchlist.
-  * When I'm on the /watchlist/new page:
+  * When I'm on the /watchlists/new page:
     * I can create and submit a new watchlist.
 
 ## Viewing Watchlist
@@ -78,7 +79,7 @@
 
 ## Updating Watchlist
 * As a logged in user, I want to be able to edit my watchlists by clicking an Edit button associated with the watchlist anywhere that watchlist appears.
-  * When I'm on the /watchlist or /watchlist/:id pages:
+  * When I'm on the /watchlists or /watchlists/:id pages:
     * When I click the "Edit" button a modal confirmation will be shown
     * I can click "Confirm Edit" to make permanent changes to watchlists I have made.
       * So that I can add or remove stocks associated with that specific watchlist.
