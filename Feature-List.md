@@ -21,7 +21,7 @@
 * Logged in users can CREATE their own Watchlist.
 * Logged in users can EDIT and DELETE their own Watchlists.
 
-# 6. Asset/Stock Search
+# 6. Stock Search
 * Logged in users can GET specified requested stocks using the search bar.
 
 
