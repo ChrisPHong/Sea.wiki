@@ -14,7 +14,7 @@
 * Get all of the Stocks
 * `GET /stocks`
 * Gets a specific review
-* `GET /api/reviews/reviewId`
+* `GET /stocks/stockId`
 
 # Search
 * Get certain stocks
