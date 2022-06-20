@@ -6,7 +6,7 @@ Sea, inspired by <a href="https://robinhood.com/us/en/" target="_blank">Robinhoo
 
 Application PostgreSQL database design.
 
-## [Features List](https://github.com/graceechi/Flavr/wiki/Features-List)
+## [Features List](https://github.com/ChrisPHong/Sea/wiki/Feature-List)
 
 List of Sea application features for minimum viable product (MVP).
 
