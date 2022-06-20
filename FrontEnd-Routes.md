@@ -14,7 +14,7 @@
   * `/watchlists/:id`
 
 # Stocks
-* Gets a specific review
+* Gets a specific stock and it'll display the stock's price, and ticker symbol
   * `/stocks/:id`
 
 # Search
