@@ -1,3 +1,6 @@
+# Splash Page
+* A user that is not logged in will see the splash page.
+  * `/`
 # Watchlists
 * Get all of the Watchlists
   * `/watchlists`
@@ -19,8 +22,9 @@
   * `/stocks/search`
 
 # Portfolio
-* Get the user's portfolio
+* Logged in Users will get the user's portfolio
   * `/`
+  * `/watchlists`
 
 # Transactions
 * Get all of the user's transactions
