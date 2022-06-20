@@ -7,27 +7,24 @@
 # 2. Hosting on Heroku
 * Link TBD
 
-# 3. Businesses
+# 3. Dashboard + Portfolio
 * Logged in users can CREATE their own business
 * Logged in users can GET all of their businesses  
 * Logged in users can EDIT and DELETE their own businesses.
 
-# 5. Reviews/Ratings
+# 5. Asset/Stock Detail
 * Logged in users can POST reviews/ratings on businesses.
 * Logged in users can EDIT and DELETE their own reviews/ratings.
 * Logged in users can GET see all of the reviews/ratings for each business.
 
-# 6. Likes for Businesses
+# 6. Watchlist
 * Logged in users can POST a like for a business
 * Logged in users can DELETE a like for a business
 
-# 7. Bonus Features
-* Search/filters
-* AWS Upload
-* Google Maps
-* Mark Reviews funny, cool, useful etc
-* Profile
-* Friends
+# 7. Asset/Stock Search
+* 
+
+
 
 
 
