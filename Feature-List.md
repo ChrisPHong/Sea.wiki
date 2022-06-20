@@ -15,8 +15,6 @@
 
 # 4. Asset/Stock Detail
 * Logged in users can GET Stock details.
-* Logged in users can ADD a stock their watchlist
-* Logged in users can DELETE a stock from their watchlist
 
 # 5. Watchlist
 * Logged in users can GET all of their Watchlists.
