@@ -95,3 +95,17 @@
   * When I'm on the /search page:
     * I can view the results from the search bar input.
     * I want to be able to view a specific stock and its details after clicking a result.
+
+## Create Transaction
+* As a logged in user, I want to be able to create a transaction.
+  * When I buy or sell a stock:
+    * A transaction will be created.
+
+## Viewing Transaction
+* As a logged in user, I want to be able to view transactions that I have made.
+  * When I'm on the /transactions page:
+    * I can view all my transactions.
+    * I want to be able to view a specific transaction and its details.
+  * When I'm on the /transactions/:id page:
+    * I can view the stock of the transaction.
+    * So that I can see a specific transaction.
