@@ -6,7 +6,7 @@
    * I would like to be able to enter my name, email, username, and preferred password on a clearly laid out form.
    * I would like the website to log me in upon successful completion of the sign-up form.
      * So that I can seamlessly access the site's functionality
-   * After completion of the sign-up form I would like to be redirected to the main page.
+   * After completion of the sign-up form I would like to be redirected to the portfolio page to start adding stocks
  * When I enter invalid data on the sign-up form:
    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
    * So that I can try again without needing to refill forms I entered valid data into.
@@ -34,34 +34,32 @@
     * I can log out of my account and be redirected to a page displaying recent Stories.
       * So that I can easily log out to keep my information secure.
 
+## Delete Account
+* As a logged in user, I want to delete my account by clicking a confirm delete button.
+  * While on the confirmation delete page:
+    * I can delete my account and the associated portfolio and be redirected to the splash page.
+      * So that I can delete my account and prevent losing more money. 
+
 ## Create Portfolio
-* As a logged in user, I want to be able to create new portfolios.
-  * When I'm on the /portfolios/new page:
-    * I can create and submit a new portfolio.
+* When I create an account, a new portfolio will be made for me.
+  * I will be able to add stocks to the new portfolio.
 
-## Viewing Portfolios
-* As a logged in user, I want to be able to view portfolios that I have created.
-  * When I'm on the /portfolios page:
-    * I can view all my portfolios.
-    * I can see how well my portfolios are doing.
-    * I want to be able to view a specific portfolio and its associated stocks.
-  * When I'm on the /portfolios/:id page:
-    * I can view the content of the portfolio, as well as the associated stocks.
+## Viewing Dashboard + Portfolio
+* As a logged in user, I want to be able to view the portfolio that I have created.
+  * When I'm on the /portfolio page:
+    * I can view the content of the portfolio as well as the associated stocks.
     * So that I can view which stocks are helping my portfolio.
+    * I can view recent news, top stocks, and other details.
 
-## Updating Portfolios
-* As a logged in user, I want to be able to edit my portfolios by clicking an Edit button associated with the portfolio anywhere that portfolio appears.
-  * When I'm on the /portfolios, /portfolios/:id, or /users/:id/portfolios pages:
+## Updating Portfolio
+* As a logged in user, I want to be able to edit my portfolio by clicking an Edit button associated with the portfolio anywhere that portfolio appears.
+  * When I'm on the /portfolio page:
     * When I click the "Edit" button a modal confirmation will be shown
-    * I can click "Confirm Edit" to make permanent changes to portfolios I have posted.
-      * So that I can add or remove stocks associated with that specific portfolio.
+    * I can click "Confirm Edit" to make permanent changes to portfolio I have posted.
+      * So that I can add or remove stocks associated with that portfolio.
 
-## Deleting Portfolios
-* As a logged in user, I want to be able to delete my portfolios by clicking an Delete button associated with the portfolio anywhere that portfolio appears.
-  * When I'm on the /portfolios, /portfolios/:id, or /users/:id/portfolios pages:
-    * When I click the "Delete" button a modal confirmation will be shown
-    * I can click "Confirm Delete" to permanently delete a portfolio I have posted.
-      * So that when I realize the portfolio is no good, I can delete it and prevent losing any more money.
+## Deleting Portfolio
+* When I delete my account, the portfolio associated with my account will be deleted.
 
 ## Viewing Stocks
 * As a logged in user, I want to be able to view stocks that I can buy.
