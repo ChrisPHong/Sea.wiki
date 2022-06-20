@@ -25,6 +25,7 @@
 * Logged in Users will get the user's portfolio
   * `/`
   * `/watchlists`
+  * `/news`
 
 # Transactions
 * Get all of the user's transactions
