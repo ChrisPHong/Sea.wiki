@@ -1,4 +1,4 @@
-![Sea-DB](https://user-images.githubusercontent.com/90019010/174687493-8b150b91-99a5-4ebf-82d7-ac5da5a15aeb.png)
+![Sea-DB](https://user-images.githubusercontent.com/90019010/174689338-1703efa9-f309-4d45-b7da-fbbd8f7c0477.png)
 
 ### `Users`
 
