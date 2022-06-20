@@ -11,8 +11,6 @@
   * `/watchlists/:id`
 
 # Stocks
-* Get all of the Stocks
-  * `/stocks`
 * Gets a specific review
   * `/stocks/:id`
 
