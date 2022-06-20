@@ -14,6 +14,7 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
+| name | string | not null, fk |
 | userId | integer | not null, fk |
 
 * `userId` references `Users` table
