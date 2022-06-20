@@ -14,11 +14,11 @@
 * Get all of the Stocks
   * `/stocks`
 * Gets a specific review
-  * `/stocks/stockId`
+  * `/stocks/:id`
 
 # Search
 * Get certain stocks
-  * `/search`
+  * `/stock/search`
 
 # Portfolio
 * Get the user's portfolio
