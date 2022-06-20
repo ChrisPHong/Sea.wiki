@@ -18,3 +18,15 @@
 | userId | integer | not null, fk |
 
 * `userId` references `Users` table
+
+### `Transactions`
+| column name | data type | details |
+| ------- | --- | --- |
+| id | integer | not null, primary key |
+| transaction_price | float | not null |
+| transaction_type | string | not null |
+| transaction_date | date | not null |
+| userId | integer | not null, fk |
+
+* `userId` references `Users` table
+
