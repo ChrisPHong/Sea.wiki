@@ -49,11 +49,11 @@
   * When I'm on the /portfolio page:
     * I can view the content of the portfolio as well as the associated stocks.
     * So that I can view which stocks are helping my portfolio.
-    * I can also view recent news, top stocks, and other details.
+    * I can also view recent news and watchlists on my dashboard.
 
 ## Updating Portfolio
 * As a logged in user, I want to be able to edit my portfolio by clicking an Edit button associated with the portfolio anywhere that portfolio appears.
-  * When I'm on the /portfolio page:
+  * When I'm on the home page:
     * When I click the "Edit" button a modal confirmation will be shown
     * I can click "Confirm Edit" to make permanent changes to portfolio I have posted.
       * So that I can add or remove stocks associated with that portfolio and change the name.
