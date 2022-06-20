@@ -1,29 +1,29 @@
 # Watchlists
 * Get all of the Watchlists
-* `GET /watchlists`
+  * `GET /watchlists`
 * Create a new Watchlist
-* `POST /watchlists`
+  * `POST /watchlists`
 * Update a Watchlist
-* `PUT /watchlists/watchlistId`
+  * `PUT /watchlists/:id`
 * Delete a watchlist
-* `DELETE /watchlists/watchlistId`
+  * `DELETE /watchlists/:id`
 * Gets a specific watchlist
-* `GET /watchlists/watchlistId`
+  * `GET /watchlists/:id`
 
 # Stocks
 * Get all of the Stocks
-* `GET /stocks`
+  * `GET /stocks`
 * Gets a specific review
-* `GET /stocks/stockId`
+  * `GET /stocks/stockId`
 
 # Search
 * Get certain stocks
-* `GET /search`
+  * `GET /search`
 
 # Portfolio
 * Get the user's portfolio
-* `GET /`
+  * `GET /`
 
 # Transactions
 * Get all of the user's transactions
-* `GET /transactions`
+  * `GET /transactions`
