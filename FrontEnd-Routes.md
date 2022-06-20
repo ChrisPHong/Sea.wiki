@@ -22,7 +22,7 @@
   * `/stocks/search`
 
 # Portfolio
-* Logged in Users will get the user's portfolio and news articles
+* Logged in Users will get the user's portfolio and and their watchlists on the side and at the bottom of the portfolio, you'll be able to see the news articles.
   * `/`
   * `/watchlists`
 
