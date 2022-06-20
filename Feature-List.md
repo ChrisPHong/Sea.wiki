@@ -7,13 +7,13 @@
 # 2. Hosting on Heroku
 * Link TBD
 
-# 3. Dashboard + Portfolio
+# 3. Portfolio
 * Logged in users can CREATE a portfolio.
 * Logged in users can GET their dashboard and portfolio.
 * Logged in users can UPDATE and DELETE their Portfolio.
 
 
-# 4. Asset/Stock Detail
+# 4. Stock Detail
 * Logged in users can GET Stock details.
 
 # 5. Watchlist
