@@ -34,12 +34,6 @@
     * I can log out of my account and be redirected to a page displaying recent Stories.
       * So that I can easily log out to keep my information secure.
 
-## Delete Account
-* As a logged in user, I want to delete my account by clicking a confirm delete button.
-  * While on the confirmation delete page:
-    * I can delete my account and the associated portfolio and be redirected to the splash page.
-      * So that I can delete my account and prevent losing more money. 
-
 ## Create Portfolio
 * When I create an account, a new portfolio will be made for me.
   * I will be able to add stocks to the new portfolio.
@@ -57,9 +51,6 @@
     * When I click the "Edit" button a modal confirmation will be shown
     * I can click "Confirm Edit" to make permanent changes to portfolio I have posted.
       * So that I can add or remove stocks associated with that portfolio and change the name.
-
-## Deleting Portfolio
-* When I delete my account, the portfolio associated with my account will be deleted.
 
 ## Viewing Stocks
 * As a logged in user, I want to be able to view stocks that I can buy.
