@@ -1,14 +1,14 @@
-# `/watchlist`
-### `GET /watchlist/:id`
+# `/watchlists`
+### `GET /watchlists/:id`
 * A signed in user will be able to have multiple watchlists with multiple stocks inside each watchlist
 
-### `POST /watchlist`
+### `POST /watchlists`
 * A signed in user will be able to create a new watchlist to compartmentalize different stock sectors.
 
-### `PUT /watchlist/:id`
+### `PUT /watchlists/:id`
 * A signed in user will be able to edit their watchlist and remove the associated stocks that are under the specified watchlist.
 
-### `DELETE /watchlist/:id`
+### `DELETE /watchlists/:id`
 * A signed in user will be able to delete an entire watchlist and all of its associated stocks within that watchlist.
 
 # `/users`
@@ -18,12 +18,21 @@
 ### `PUT /users/:id`
 * A signed in user will be able to update their information.
 
-# `/stocks`
-### `GET /stocks/search`
-* A user will be able to look up any stock based on the name or ticker symbol.
+### `POST /users/login`
+* Users can login.
 
+### `POST /users/register`
+* Users can register new a new account.
+
+# `/stocks`
 ### `GET /stocks/:id`
 * A user will be able to look up a stock and its information.
 
+# `/transactions`
+### `GET /transactions`
+* Return a list of previous transactions.
+
+### `POST /transactions/add`
+* User buys or sells stocks
 
 
