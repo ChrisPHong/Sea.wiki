@@ -6,7 +6,7 @@
    * I would like to be able to enter my name, email, username, and preferred password on a clearly laid out form.
    * I would like the website to log me in upon successful completion of the sign-up form.
      * So that I can seamlessly access the site's functionality
-   * After completion of the sign-up form I would like to be redirected to the portfolio page to start adding stocks
+   * After completion of the sign-up form, a portfolio will be created and associated with my account. Then I would like to be redirected to the portfolio page to start adding stocks
  * When I enter invalid data on the sign-up form:
    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
    * So that I can try again without needing to refill forms I entered valid data into.
@@ -49,14 +49,14 @@
   * When I'm on the /portfolio page:
     * I can view the content of the portfolio as well as the associated stocks.
     * So that I can view which stocks are helping my portfolio.
-    * I can view recent news, top stocks, and other details.
+    * I can also view recent news, top stocks, and other details.
 
 ## Updating Portfolio
 * As a logged in user, I want to be able to edit my portfolio by clicking an Edit button associated with the portfolio anywhere that portfolio appears.
   * When I'm on the /portfolio page:
     * When I click the "Edit" button a modal confirmation will be shown
     * I can click "Confirm Edit" to make permanent changes to portfolio I have posted.
-      * So that I can add or remove stocks associated with that portfolio.
+      * So that I can add or remove stocks associated with that portfolio and change the name.
 
 ## Deleting Portfolio
 * When I delete my account, the portfolio associated with my account will be deleted.
@@ -87,14 +87,20 @@
 
 ## Updating Watchlist
 * As a logged in user, I want to be able to edit my watchlists by clicking an Edit button associated with the watchlist anywhere that watchlist appears.
-  * When I'm on the /watchlist, /watchlist/:id, or /users/:id/watchlist pages:
+  * When I'm on the /watchlist or /watchlist/:id pages:
     * When I click the "Edit" button a modal confirmation will be shown
     * I can click "Confirm Edit" to make permanent changes to watchlists I have made.
       * So that I can add or remove stocks associated with that specific watchlist.
 
 ## Deleting Watchlist
 * As a logged in user, I want to be able to delete my watchlists by clicking an Delete button associated with the watchlist anywhere that watchlist appears.
-  * When I'm on the /watchlists, /watchlists/:id, or /users/:id/watchlists pages:
+  * When I'm on the /watchlists or /watchlists/:id pages:
     * When I click the "Delete" button a modal confirmation will be shown
     * I can click "Confirm Delete" to permanently delete a watchlist I have posted.
       * So that when I realize there's nothing important to follow in that watchlist, I can delete it.
+
+## Viewing search
+* As a logged in user, I want to be able to search for available stocks.
+  * When I'm on the /search page:
+    * I can view the results from the search bar input.
+    * I want to be able to view a specific stock and its details after clicking a result.
