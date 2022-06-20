@@ -18,7 +18,7 @@
 
 # Search
 * Get certain stocks
-  * `/stock/search`
+  * `/stocks/search`
 
 # Portfolio
 * Get the user's portfolio
