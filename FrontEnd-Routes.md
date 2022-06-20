@@ -22,10 +22,9 @@
   * `/stocks/search`
 
 # Portfolio
-* Logged in Users will get the user's portfolio
+* Logged in Users will get the user's portfolio and news articles
   * `/`
   * `/watchlists`
-  * `/news`
 
 # Transactions
 * Get all of the user's transactions
