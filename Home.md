@@ -16,6 +16,10 @@ List of `Sea` application features for minimum viable product (MVP).
 
 ## [Frontend Routes](https://github.com/ChrisPHong/Sea/wiki/FrontEnd-Routes)
 
+Frontend client routes.
+
 ## [User Stories](https://github.com/ChrisPHong/Sea/wiki/User-Stories)
+
+User functionality.
 
 
