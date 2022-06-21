@@ -16,7 +16,7 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
-| name | string | not null |
+| name | string | not null, unique |
 | stock_symbol | string | not null |
 | userId | integer | not null, fk |
 
