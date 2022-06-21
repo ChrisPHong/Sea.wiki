@@ -42,7 +42,7 @@
   * `/stocks/search`
   * Displays a search bar where users can enter name of stock.
   * Displays stocks that best match the search input value.
-  * Displays nothing when nothing matches the search input.
+  * Displays nothing when there are no matches for search input value.
 
 ## Portfolio
 * Logged in Users will get the user's portfolio and their watchlists on the side and at the bottom of the portfolio, you'll be able to see the news articles.
