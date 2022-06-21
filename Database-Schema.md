@@ -1,4 +1,4 @@
-![Sea-DB](https://user-images.githubusercontent.com/90019010/174689338-1703efa9-f309-4d45-b7da-fbbd8f7c0477.png)
+![Sea-DB](https://user-images.githubusercontent.com/90019010/174914497-02e08808-8790-4375-a07c-fc5dbc3daff5.png)
 
 ### `Users`
 
@@ -16,7 +16,8 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
-| name | string | not null, fk |
+| name | string | not null |
+| stock_symbol | string | not null |
 | userId | integer | not null, fk |
 
 * `userId` references `Users` table
