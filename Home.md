@@ -2,6 +2,8 @@ Welcome to the `Sea` wiki!
 
 Sea, inspired by <a href="https://robinhood.com/us/en/" target="_blank">Robinhood</a>, is a simple trading app aimed to make trading in the stock market accessible for everyone.
 
+## [Backend Routes](https://github.com/ChrisPHong/Sea/wiki/User-Stories)
+
 ## [Database Schema](https://github.com/ChrisPHong/Sea/wiki/Database-Schema)
 
 Application PostgreSQL database design.
@@ -10,6 +12,8 @@ Application PostgreSQL database design.
 
 List of `Sea` application features for minimum viable product (MVP).
 
-## [Features List](https://github.com/ChrisPHong/Sea/wiki/FrontEnd-Routes)
+## [FrontEnd Routes](https://github.com/ChrisPHong/Sea/wiki/FrontEnd-Routes)
+
+## [User Stories](https://github.com/ChrisPHong/Sea/wiki/User-Stories)
 
 
