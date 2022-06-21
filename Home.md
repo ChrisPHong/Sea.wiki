@@ -20,6 +20,6 @@ Frontend client routes.
 
 ## [User Stories](https://github.com/ChrisPHong/Sea/wiki/User-Stories)
 
-User functionality.
+User functionality that allows clients to maneuver through the app.
 
 
