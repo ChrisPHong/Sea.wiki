@@ -22,7 +22,7 @@
 
 * Delete a watchlist
   * `/watchlists/:id`
-  * Displays a button near watchlist for user to remove watchlist from his or her dashboard/profile.
+  * Displays a button near watchlist for user to remove watchlist from his or her dashboard/portfolio.
 
 * Gets a specific watchlist
   * `/watchlists/:id`
