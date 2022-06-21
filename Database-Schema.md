@@ -17,7 +17,7 @@
 | ------- | --- | --- |
 | id | integer | not null, primary key |
 | name | string | not null, unique |
-| stock_symbol | string | not null |
+| ticker | string | not null |
 | userId | integer | not null, fk |
 
 * `userId` references `Users` table
@@ -26,6 +26,7 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
+| ticker | string | not null |
 | price | float | not null |
 | shares | float | not null |
 | type | string | not null |
