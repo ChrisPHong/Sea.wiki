@@ -10,4 +10,6 @@ Application PostgreSQL database design.
 
 List of `Sea` application features for minimum viable product (MVP).
 
+## [Features List](https://github.com/ChrisPHong/Sea/wiki/FrontEnd-Routes)
+
 
