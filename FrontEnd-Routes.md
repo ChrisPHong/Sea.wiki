@@ -5,6 +5,22 @@
   * Displays a log-in button that will take them to the log-in form to enter their credentials.
   * Displays the purpose and functionality of the web application.
 
+## Log-in Page
+* A user that is not logged in will see the log-in page.
+  * `/login`
+  * Displays a form where credentials can be entered.
+  * Displays a log-in button that will check the entered credentials.
+  * Displays a sign-up button that will take users to the sign-up page to create an account if they do not have an account.
+  * Displays error if log-in attempt fails.
+
+## Sign-up Page
+* A user that is not logged in will see the sign-in page.
+  * `/login`
+  * Displays a form where credentials can be entered.
+  * Displays a sign-up button that will enter user's information to create an account.
+  * Displays a log-in button that will take users to the log-in page.
+  * Displays error or errors if sign-up attempt fails.
+
 ## Watchlists
 * Get all of the Watchlists
   * `/watchlists`
