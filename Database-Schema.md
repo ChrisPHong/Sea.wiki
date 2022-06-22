@@ -23,11 +23,12 @@
 
 * `userId` references `users` table
 
-### `watchlist_tickers`
+### `company`
 
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
+| name | string | not null |
 | ticker | string | not null |
 | watchlistId | integer | not null, fk |
 
