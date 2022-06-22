@@ -1,6 +1,6 @@
-![Sea-DB](https://user-images.githubusercontent.com/90019010/174914497-02e08808-8790-4375-a07c-fc5dbc3daff5.png)
+![Sea-DB](https://user-images.githubusercontent.com/90019010/174916241-62859b86-6020-4491-aceb-a8a3c6e6851a.png)
 
-### `Users`
+### `users`
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -11,7 +11,7 @@
 | hashedPassword | string | not null, BINARY |
 | balance | float | not null |
 
-### `Watchlists`
+### `watchlists`
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -20,9 +20,19 @@
 | ticker | string | not null |
 | userId | integer | not null, fk |
 
-* `userId` references `Users` table
+* `userId` references `users` table
 
-### `Transactions`
+### `watchlist_tickers`
+
+| column name | data type | details |
+| ------- | --- | --- |
+| id | integer | not null, primary key |
+| ticker | string | not null |
+| watchlistId | integer | not null, fk |
+
+* `watchlistId` references `watchlists` table
+
+### `transactions`
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
@@ -33,5 +43,5 @@
 | date | date | not null |
 | userId | integer | not null, fk |
 
-* `userId` references `Users` table
+* `userId` references `users` table
 
