@@ -21,6 +21,12 @@
 
 * `userId` references `users` table
 
+### `watchlist_company_join`
+| column name | data type | details |
+| ------- | --- | --- |
+| watchlistId | integer | not null |
+| companyId | integer | not null |
+
 ### `company`
 
 | column name | data type | details |
