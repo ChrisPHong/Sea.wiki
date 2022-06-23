@@ -24,9 +24,5 @@
 # 6. Stock Search
 * Logged in users can GET specified requested stocks using the search bar.
 
-# 7. Transactions
-* Logged in users can CREATE transactions by buying/selling stocks.
-* Logged in users can GET a list of all their transactions.
-
 
 
