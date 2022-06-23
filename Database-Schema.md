@@ -1,5 +1,4 @@
-
-![Sea-DB](https://user-images.githubusercontent.com/90019010/175170660-b858094b-0f26-45dd-ab45-69cf15e34fd3.png)
+![Sea_DB](https://user-images.githubusercontent.com/90019010/175356695-d3b76822-1197-485e-9106-d0b3397c56b1.png)
 
 ### `users`
 
@@ -30,6 +29,11 @@
 | id | integer | not null, primary key |
 | name | string | not null |
 | ticker | string | not null |
+| description | text | not null |
+| ceo | string | not null |
+| employees | integer | not null |
+| headquarters | string | not null |
+| founded | integer | not null |
 | watchlistId | integer | not null, fk |
 
 * `watchlistId` references `watchlists` table
