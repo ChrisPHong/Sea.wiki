@@ -34,6 +34,7 @@
 | employees | integer | not null |
 | headquarters | string | not null |
 | founded | integer | not null |
+| base_price | float | not null |
 | watchlistId | integer | not null, fk |
 
 * `watchlistId` references `watchlists` table
