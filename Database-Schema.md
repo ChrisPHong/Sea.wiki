@@ -24,8 +24,11 @@
 ### `watchlist_company_join`
 | column name | data type | details |
 | ------- | --- | --- |
-| watchlistId | integer | not null |
-| companyId | integer | not null |
+| watchlistId | integer | not null, fk |
+| companyId | integer | not null, fk |
+
+* `watchlistId` references `watchlists` table
+* `companyId` references `company` table
 
 ### `company`
 
@@ -54,6 +57,8 @@
 | type | string | not null |
 | date | date | not null |
 | userId | integer | not null, fk |
+| companyId | integer | not null, fk |
 
 * `userId` references `users` table
+* `companyId` references `company` table
 
