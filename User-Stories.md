@@ -42,8 +42,7 @@
 * As a logged in user, I want to be able to view the portfolio that I have created.
   * When I'm on the / page:
     * I can view the content of the portfolio as well as the associated stocks.
-    * So that I can view which stocks are helping my portfolio.
-    * I can also buy or sell stocks from my dashboard. 
+    * So that I can view which stocks are helping my portfolio. 
     * I can also view recent news and watchlists on my dashboard.
 
 ## Updating Portfolio
@@ -62,6 +61,7 @@
   * When I'm on the /stocks/:id page:
     * I can view the details of the stock.
     * So that I can make a decision add the stock to a portfolio.
+    * I can also buy or sell stocks from stocks details page.
 
 ## Create Watchlist
 * As a logged in user, I want to be able to create a watchlist.
