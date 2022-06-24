@@ -32,7 +32,7 @@
 ### `GET /transactions`
 * Return a list of previous transactions.
 
-### `POST /transactions/add`
+### `POST /transactions/update`
 * User buys or sells stocks
 
 
