@@ -51,7 +51,6 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
-| ticker | string | not null |
 | price | float | not null |
 | shares | float | not null |
 | type | string | not null |
