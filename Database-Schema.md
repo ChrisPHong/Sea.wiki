@@ -9,7 +9,7 @@
 | last_name | string | not null |
 | email | string | not null, unique |
 | hashedPassword | string | not null, BINARY |
-| balance | float | not null |
+| balance | float |
 
 ### `watchlists`
 
