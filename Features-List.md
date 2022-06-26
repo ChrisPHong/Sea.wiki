@@ -5,12 +5,12 @@
 * Logged out users will also be directed to the home page but will have a login button and signup button located in the top right.
 
 # 2. Hosting on Heroku
-* Link TBD
+* sea-coin.herokuapp.com
 
 # 3. Portfolio
 * Logged in users can CREATE a portfolio.
 * Logged in users can GET their dashboard and portfolio.
-* Logged in users can UPDATE and DELETE their Portfolio.
+* Logged in users can BUY/ADD and SELL/DELETE stocks to/from their Portfolio.
 
 
 # 4. Stock Detail
