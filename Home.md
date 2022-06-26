@@ -10,7 +10,7 @@ Backend API routes.
 
 Application PostgreSQL database design.
 
-## [Features List](https://github.com/ChrisPHong/Sea/wiki/Feature-List)
+## [Features List](https://github.com/ChrisPHong/Sea/wiki/Features-List)
 
 List of `Sea` application features for minimum viable product (MVP).
 
